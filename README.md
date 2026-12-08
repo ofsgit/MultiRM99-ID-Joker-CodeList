@@ -9,7 +9,7 @@ Works on **TV-509, 512, 521, 522, 523, 524, 525, 526 ULTRA** Multi RM99+ID Joker
 ## Quick start
 
 1. Find the device category: **TV**, **Set-top box (STB)**, or **satellite receiver**.
-2. Search for the device brand in the [Joker IR Code Finder](Joker-IR-Code-Finder.html), or browse the sections below.
+2. Search for the device brand in the [Joker IR Code Finder]([Joker-IR-Code-Finder.html](https://ofsgit.github.io/MultiRM99-ID-Joker-CodeList/Joker-IR-Code-Finder.html), or browse the sections below.
 3. Try the listed code(s) using the setup procedure for your remote.
 4. Test basic functions such as Power, Volume, Channel, and Input. If one code does not work correctly, try the next listed code for that brand.
 
