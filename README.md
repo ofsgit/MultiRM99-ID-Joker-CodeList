@@ -2,6 +2,8 @@
 
 A searchable reference for the **Multi RM99+ID / Joker / Premio Jitu** universal remote. It collects the numeric setup codes listed in the remote's paper manual and groups them by device type and brand.
 
+Works on **TV-509, 512, 521, 522, 523, 524, 525, 526 ULTRA** Multi RM99+ID Joker Remote Models
+
 > **Important:** These are the remote's numeric brand/setup codes (for example, a TV brand may have code `515`). They are not raw infrared protocol values or decoded IR timings.
 
 ## Quick start
